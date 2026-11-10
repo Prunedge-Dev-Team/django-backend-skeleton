@@ -189,3 +189,5 @@ api/test-results
 
 # VS Code
 /.history
+config.bat
+node_modules
